@@ -1,6 +1,6 @@
 > When you add or edit the line of a hologram, you can use one of these options instead:  
 > * {empty} to make an empty, invisible line
-> * ICON: <material>:[data] to display a [floating item](https://filoghost.me/docs/holographic-displays/icons)
+> * ICON: <material>:[data] to display a [floating item](floating item)
 
 > Each subcommand has an individual permission depending on its name. For example, the command /hd list requires the permission holographicdisplays.list. The main command /hd is accessible by everyone.
 > * holographicdisplays.update
