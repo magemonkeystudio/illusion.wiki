@@ -3,9 +3,4 @@
 * ICON: <material>:[data] to display a [floating item](https://filoghost.me/docs/holographic-displays/icons)
 
 # Commands
-/hd  
-Description: Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
-  
-/hd help
-holographicdisplays.help  
-Shows the main commands of the plugin, hovering on the commands will show help for each one.
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
