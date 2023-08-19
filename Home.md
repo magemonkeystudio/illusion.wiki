@@ -2,6 +2,10 @@
 > * {empty} to make an empty, invisible line
 > * ICON: <material>:[data] to display a [floating item](https://filoghost.me/docs/holographic-displays/icons)
 
+> Each subcommand has an individual permission depending on its name. For example, the command /hd list requires the permission holographicdisplays.list. The main command /hd is accessible by everyone.
+> * holographicdisplays.update
+> * Receive update notifications on join if enabled in the [configuration](https://filoghost.me/docs/holographic-displays/config).
+
 # Commands
 Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
 * /hd 
