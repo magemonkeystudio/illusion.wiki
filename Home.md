@@ -8,13 +8,17 @@ Main command of the plugin, short alias of /hologram. Shows info about it, the v
 * /hd 
 * Everyone has access to this command.  
 
+
 ***
+
 
 Shows the main commands of the plugin, hovering on the commands will show help for each one.  
 * /hd help  
 * holographicdisplays.help  
 
+
 ***
+
 
 Creates a new hologram with the given name at your location. This name is used in the other commands. Optional: add text to replace the default line. 
 * /hd create <hologramName> [text] 
