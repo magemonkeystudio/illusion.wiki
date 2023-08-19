@@ -6,6 +6,9 @@
 > * holographicdisplays.update
 > * Receive update notifications on join if enabled in the [configuration](https://filoghost.me/docs/holographic-displays/config).
 
+> All the permissions combined, if your permissions plugin supports it.
+> * holographicdisplays.*
+
 # Commands
 Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
 * /hd 
