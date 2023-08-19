@@ -1,11 +1,11 @@
-## Placeholder API
+# Placeholder API
 You can use placeholders from PlaceholderAPI if the plugin is installed. PlaceholderAPI provides placeholders for a wide range of plugins.  
   
 Format: _{papi: <placeholder here>}_ (example: _{papi: player_gamemode}_).  
   
 Note: you can also use the short format with percent signs if enabled in the configuration (example _%player_gamemode%_).  
 
-## Default Placeholders 
+# Default Placeholders 
 **{rainbow}**  
 * Animated rainbow color. The text placed after this placeholder will dynamically change color.
 ***
@@ -51,10 +51,10 @@ Note: you can also use the short format with percent signs if enabled in the con
 * The second line of the MOTD of another server.
 * Requires the "pinger" enabled and configured with server IPs in config.yml.
   
-## Custom Placeholders
+# Custom Placeholders
 You can add custom placeholders that contain **text, colors, formatting** or **normal placeholders** (they can't contain other custom placeholders). They are useful if you need to insert the same text or formatting in multiple holograms and you want to be able to modify it in a single place, or they can assist in writing special characters (You can find unicode symbols on websites like [Unicode Table](https://unicode-table.com/)).
   
-## Default Custom Placeholders
+# Default Custom Placeholders
 <pre>
 placeholders:
   '{custom_placeholder}': 'This is a custom placeholder.'
@@ -63,7 +63,7 @@ placeholders:
   '{separator}': '&8&m          '  # Horizontal line using strikethrough format (&m)
 </pre>
   
-## Adding custom placeholders
+# Adding custom placeholders
 The file _/plugins/HolographicDisplays/custom-placeholders.yml_ contains the list of custom placeholders. 
 To add a new placeholder:
 1. Open /plugins/HolographicDisplays/placeholders.yml.
