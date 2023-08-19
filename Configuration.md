@@ -1,7 +1,7 @@
-`The configuration is located in /plugins/HolographicDisplays/config.yml.
-
-This is the default configuration with descriptions:
-
+The configuration is located in /plugins/HolographicDisplays/config.yml.  
+  
+This is the default configuration with descriptions:  
+<pre>
 # How much space there should be between the lines of holograms.
 space-between-lines: 0.02
 
@@ -83,4 +83,5 @@ time:
 update-notification: true
 
 # Display debug information on the console. Keep it disabled.
-debug: false`
+debug: false
+</pre>
