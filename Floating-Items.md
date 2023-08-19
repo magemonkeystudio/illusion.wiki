@@ -9,4 +9,5 @@ Only material is required, other values are optional. [Click here](https://hub.s
   * This method is for 1.13+  
 * Example with data value (red wool): /hd create test ICON: wool:14  
   * This method only works on versions below 1.13  
-* Example with NBT tags (green leather chestplate): /hd create test ICON: leather chestplate {display:{color:65280}}  
+* Example with NBT tags (green leather chestplate)
+  *  /hd create test ICON: leather chestplate {display:{color:65280}}  
