@@ -9,7 +9,7 @@
 > All the permissions combined, if your permissions plugin supports it.
 > * holographicdisplays.*
 
-**Commands**
+**Commands**  
 Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
 * /hd 
 * Everyone has access to this command.  
