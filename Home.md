@@ -7,6 +7,8 @@
 * /hd 
 * **Permission:** Everyone has access to this command.
 
+***
+
 > Shows the main commands of the plugin, hovering on the commands will show help for each one. 
 * /hd help
 * **Permission:** holographicdisplays.help
