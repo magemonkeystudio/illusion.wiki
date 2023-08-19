@@ -4,3 +4,21 @@
 
 # Commands
 * **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd help** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd create <hologramName> [text]** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
+* **/hd** Main command of the plugin, short alias of /hologram. Shows info about it, the version and the developer.  
