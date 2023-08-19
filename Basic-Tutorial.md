@@ -18,7 +18,7 @@ Holograms support standard colors and formatting like most plugins, and also inc
 Example which displays colors and formatting: /hd create example &7&lColor test&r: &uRainbow  
 ***
 **Floating items**
-You can use items instead of text inside holograms by using the format ICON: <material> instead of the normal text when changing/adding a line. For more information about floating items [click here](https://filoghost.me/docs/holographic-displays/icons).  
+You can use items instead of text inside holograms by using the format ICON: <material> instead of the normal text when changing/adding a line. For more information about floating items [click here](floating-item).  
   
 Example for displaying a diamond: /hd create example ICON: diamond  
 ***
