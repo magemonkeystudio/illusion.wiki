@@ -12,3 +12,4 @@ With the VisibilitySettings you can choose if all the players should see or not 
 // Hide the hologram to everyone
 visibilitySettings.setGlobalVisibility(Visibility.HIDDEN);
 </pre>
+Let's show it `back`:  
