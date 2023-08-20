@@ -1,7 +1,7 @@
 This basic tutorial will explain how to check that HolographicDisplays is enabled (if strictly required) and how to create your first hologram.
   
 # 1) Download and Recommendations
-See the main [README.md](https://github.com/filoghost/HolographicDisplays/blob/master/README.md) if you use Maven or Gradle. Alternatively, you can directly download the JAR file [here](https://repo.codemc.io/service/rest/repository/browse/maven-public/me/filoghost/holographicdisplays/holographicdisplays-api/) (not recommended).
+See the main [README.md](https://github.com/promcteam/ProHolographicDisplays/blob/master/README.md) (not recommended).
   
 Use the latest version of HolographicDisplays while coding and ask your users to do the same. The API can change, and some methods could be missing in previous versions.
   
