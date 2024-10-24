@@ -1,5 +1,5 @@
 ## Overview
-## [Basic Tutorial](Basic-Tutorial)
+* [Basic Tutorial](Basic-Tutorial)
 * [FAQ](FAQ)
 
 ## Administration
