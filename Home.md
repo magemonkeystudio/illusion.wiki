@@ -1,4 +1,22 @@
-You have reached the home of Illusion!
+## Overview
+## [Basic Tutorial](Basic-Tutorial)
+FAQ
+
+## Administration
+Commands
+Placeholders
+Configuration
+Floating Item
+Animations
+Colors & Formatting
+
+## For Developers
+API Basic Tutorial
+API Editing Holograms
+API Floating Items
+API Individual Holograms
+API Moving Holograms
+API Power Ups
 
 We have been given permission by the original author, Filoghost to continue this project over on Spigot.
 
