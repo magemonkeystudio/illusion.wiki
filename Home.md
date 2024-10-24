@@ -1,4 +1,4 @@
-You have reached the home of ProHolograhpicDisplays!
+You have reached the home of Illusion!
 
 We have been given permission by the original author, Filoghost to continue this project over on Spigot.
 
