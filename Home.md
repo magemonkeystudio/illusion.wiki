@@ -6,6 +6,7 @@
 * [Commands](Commands)
 * [Placeholders](Placeholders)
 * [Configuration](Configuration)
+* [Colors & Formatting](Colors-&-Formatting)
 * [Floating Item](Floating-Item)
 * [Animations](Animations)
 * [Animations](Animations)
