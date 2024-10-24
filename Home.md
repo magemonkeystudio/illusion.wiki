@@ -9,7 +9,6 @@
 * [Colors & Formatting](Colors-&-Formatting)
 * [Floating Item](Floating-Item)
 * [Animations](Animations)
-* [Animations](Animations)
 
 ## For Developers
 * [API Basic Tutorial](API-Basic-Tutorial)
